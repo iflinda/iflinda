@@ -49,9 +49,7 @@ Furthermore, I'm a firm believer in open source projects and giving back to the 
 
 Feel free to connect with me, I'm always looking to meet new developers.
 
-📧 [informlinda@gmal.com](mailto:informlinda@gmail.com)
-
-🌐 [Website](https://www.lindaful.com)
+📧 [informlinda@gmail.com](mailto:informlinda@gmail.com)
 
 💼 [LinkedIn](https://www.linkedin.com/in/iflinda)
 
