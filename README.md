@@ -8,10 +8,6 @@ I'm passionate about front-end and back-end development. I enjoy designing, deve
 
 Furthermore, I'm a firm believer in open source projects and giving back to the community. I love how a community of people worldwide can collaborate on amazing projects.
 
-## GitHub Statistics
-
-![Linda's GitHuB Stats](https://github-readme-stats.vercel.app/api?username=iflinda&theme=vue&count_private=true)
-
 ## Technologies
 ### Languages
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
